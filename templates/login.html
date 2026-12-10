@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block public_content %}
+<div class="login-page">
+  <div class="login-art">
+    <div class="art-brand"><span class="brand-mark">E</span><span><b>ExamCell</b><small>COLLEGE ADMINISTRATION</small></span></div>
+    <div class="art-content"><span class="pill light">EXAMINATION OPERATIONS</span><h1>Plan with clarity.<br><em>Seat with confidence.</em></h1><p>A secure workspace for examination cell teams to coordinate schedules, halls and seating arrangements.</p>
+      <div class="art-stats"><div><b>01</b><span>Centralized records</span></div><div><b>02</b><span>Smart allocation</span></div><div><b>03</b><span>Clear reports</span></div></div>
+    </div><div class="art-footer">INTERNAL USE · AUTHORIZED PERSONNEL ONLY</div>
+  </div>
+  <div class="login-panel"><div class="login-box"><div class="mobile-brand"><span class="brand-mark">E</span><b>ExamCell</b></div><span class="eyebrow">WELCOME BACK</span><h2>Sign in to your workspace</h2><p class="muted">Use your examination office account to continue.</p>
+    <form method="post" class="form-stack"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <label>Username<input name="username" required autocomplete="username" placeholder="Enter your username"></label>
+      <label>Password<input type="password" name="password" required autocomplete="current-password" placeholder="Enter your password"></label>
+      <button class="btn btn-primary btn-full" type="submit">Sign in <span>→</span></button>
+    </form><div class="login-note"><span>▣</span> Restricted to Admin and Examination Cell Staff</div>
+  </div><div class="login-copyright">© {{ now().year }} ExamCell · Secure internal access</div></div>
+</div>
+{% endblock %}
